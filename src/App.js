@@ -9,7 +9,7 @@ const SHOP_CONFIG = {
   vkGroupUrl: "https://vk.ru/club236313284",
   vkChannelUrl:
     "https://vk.ru/?u=2&to=L2ltL2NoYW5uZWxzLy0yMzczNzc4MDU/dDJmcz0wMTQzZGU1N2QyMmU1YzJiZDRfMw--",
-  maxMessengerUrl: "https://max.ru/join/bT9qTZaXzce5UGbIY1M1bJrO2CNwg5UPlNXSHbPGmuc",
+  maxMessengerUrl: "https://max.ru/channel_ryba_moya_gubern",
   address: "ул. Кузнецова, 6А, Новокузнецк (Губернский рынок)",
   yandexMapLink: "https://yandex.ru/maps/org/ryba_moya/143227952967/?ll=87.136978%2C53.746522&z=17",
   yandexMapsRouteUrl: "https://yandex.ru/maps/237/novokuznetsk/?ll=87.136978%2C53.746522&mode=routes&rtext=~53.746724%2C87.137262&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D143227952967&z=17",
@@ -17,7 +17,8 @@ const SHOP_CONFIG = {
 };
 
 const getSocialLinks = (telegramUrl) => [
-  { href: telegramUrl, label: "Телеграм" },
+    { href: telegramUrl, label: "Телеграм" },
+  
   { href: SHOP_CONFIG.vkGroupUrl, label: "Группа ВК" },
   { href: SHOP_CONFIG.vkChannelUrl, label: "Канал ВК" },
   { href: SHOP_CONFIG.maxMessengerUrl, label: "MAX" },
